@@ -7,7 +7,7 @@ name = "Tiny Tiny RSS"
 description.en = "News feed (RSS/Atom) reader and aggregator"
 description.fr = "Lecteur de flux d’actualité utilisant les protocoles RSS et Atom"
 
-version = "2026.12.19~ynh1"
+version = "2026.12.27~ynh1"
 
 maintainers = []
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
 [resources]
     [resources.sources.main]
 
-    url = "https://github.com/tt-rss/tt-rss/archive/db8f395e07f3c90c607efd9fde1bdc2e798c4e07.tar.gz"
-    sha256 = "02f5327afff7e6f36d49cd4e43e91303fcdd1e4b47edd686bf861c2d8aeb0f99"
+    url = "https://github.com/tt-rss/tt-rss/archive/9ed7e458bbfadfa02443151fdc21be499a7b6b51.tar.gz"
+    sha256 = "730f58ec8ed36af0d166603a90de16e086f10df1812185c481541d4000ea14b5"
     
     autoupdate.upstream = "https://github.com/tt-rss/tt-rss"
     autoupdate.strategy = "latest_github_commit"
